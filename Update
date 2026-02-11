@@ -1,0 +1,7 @@
+vim update.sh
+
+sudo apt update -y && sudo apt upgrade -y
+clear
+echo ALL DONE!!!
+
+cowsay ALL DONE!!!
